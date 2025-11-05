@@ -1,0 +1,27 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+#map {
+  margin: auto;
+  width: 90%;
+  height: 600px;
+  border: 1px solid #ccc;
+  position: relative;
+}
+
+.hidden {
+  display: none;
+}
+
+#tooltip {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #333;
+  padding: 8px;
+  border-radius: 4px;
+  pointer-events: none;
+  font-size: 14px;
+}
